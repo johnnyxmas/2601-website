@@ -13,13 +13,13 @@
     "cookie": "^0.7.2"
   },
   "devDependencies": {
-    "rollup": "^4.46.2",
-    "@sveltejs/kit": "^2.29.1",
+    "rollup": "^4.70.0",
+    "@sveltejs/kit": "^3.1.1",
     "@sveltejs/vite-plugin-svelte": "^6.1.1",
     "@tsconfig/svelte": "^5.0.4",
     "svelte": "^5.38.1",
     "svelte2tsx": "^0.7.42",
     "typescript": "^5.9.2",
-    "vite": "^7.1.5"
+    "vite": "^8.4.1"
   }
 }
