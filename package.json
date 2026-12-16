@@ -19,7 +19,7 @@
     "@tsconfig/svelte": "^5.0.9",
     "svelte": "^5.60.2",
     "svelte2tsx": "^0.7.64",
-    "typescript": "^5.9.2",
+    "typescript": "^7.0.2",
     "vite": "^7.1.5"
   }
 }
